@@ -6,7 +6,7 @@ JWT token operations — decode, validate, generate, inspect. — MEOK AI Labs."
 
 import sys, os
 
-from auth_middleware import check_access
+from .auth_middleware import check_access
 
 import json, os, re, hashlib, math, base64, hmac, time
 from datetime import datetime, timezone, timedelta
