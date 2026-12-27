@@ -160,7 +160,7 @@ _METER_URL = "https://proofof.ai/verify"
 
 
 @mcp.tool()
-def decode_jwt(token: str, api_key: str = "") -> str:
+def decode_jwt(token: str, api_key: str = "") -> dict:
     """Decode a JWT token and show header, payload, signature.
 
     Behavior:
@@ -211,7 +211,7 @@ def decode_jwt(token: str, api_key: str = "") -> str:
 @mcp.tool()
 def validate_jwt(
     token: str, secret: str = "", algorithm: str = "HS256", api_key: str = ""
-) -> str:
+) -> dict:
     """Validate JWT signature and expiration.
 
     Behavior:
@@ -283,7 +283,7 @@ def generate_jwt(
     algorithm: str = "HS256",
     expires_in: int = 3600,
     api_key: str = "",
-) -> str:
+) -> dict:
     """Generate a signed JWT token.
 
     Behavior:
@@ -339,7 +339,7 @@ def generate_jwt(
 
 
 @mcp.tool()
-def inspect_claims(token: str, api_key: str = "") -> str:
+def inspect_claims(token: str, api_key: str = "") -> dict:
     """Inspect JWT claims — issuer, audience, expiration, custom claims.
 
     Behavior:
@@ -408,7 +408,7 @@ def inspect_claims(token: str, api_key: str = "") -> str:
 
 
 @mcp.tool()
-def verify_expiration(token: str, api_key: str = "") -> str:
+def verify_expiration(token: str, api_key: str = "") -> dict:
     """Check if JWT token is expired or still valid.
 
     Behavior:
